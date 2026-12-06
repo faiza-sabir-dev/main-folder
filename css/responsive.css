@@ -1,0 +1,19 @@
+@media(max-width:576px){
+.hero{
+        height:250px;
+}
+.Pname{
+   padding-right:40px;
+   text-align: center;
+   font-size:35px;
+}
+}
+@media(max-width:768px){
+.service-cards{
+    align-self: center;
+    margin:auto;
+}
+}
+@media(max-width:1024px){
+
+}
