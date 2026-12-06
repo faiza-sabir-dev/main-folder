@@ -13,6 +13,20 @@
     align-self: center;
     margin:auto;
 }
+.Pname{
+    background-color: var(--Fresh-Green);
+    width:50%;
+    height:100px;
+    text-align: center;
+    font-size:40px
+}
+.cards{
+    flex-direction: column;
+    
+}
+.verified{
+    position:static;
+}
 }
 @media(max-width:1024px){
 
