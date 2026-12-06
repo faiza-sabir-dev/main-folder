@@ -25,7 +25,12 @@
     
 }
 .verified{
-    position:static;
+   width:60%;
+   margin-top:10px;
+   margin-left:10px;
+}
+.icons-line{
+    width:50%;
 }
 }
 @media(max-width:1024px){
