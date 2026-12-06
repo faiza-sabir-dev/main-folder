@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:"Inter", sans-serif;
+}
+body{
+    color:#2B3644;
+    font-weight:400;
+}
+:root{
+    /* buttons and links */
+    --Sahulat-green:#1E7A3E;
+
+   /* accents,success */
+   --Fresh-Green:#2E9B4F;
+  
+/* secondary,info */
+--Sahulat-Blue:#1D5FA8;
+
+/* headings */
+--Ink:#0F2A4A;
+
+ 
+/* cards */
+--Mint-Surface:#F3F8F4;
+
+--font-family:"Inter", sans-serif;
+
+}
+.card{
+    background-color: var(--Mint-Surface);
+}
+.btn{
+    color:white;
+    background-color: var(--Sahulat-green);
+}
+.btn:hover{
+        background-color: var(--Sahulat-green);
+    color:white;
+
+}
+.textarea{
+    height:70px;
+}
+label{
+    color:var(--Ink);
+}
+.p-data{
+    background-color:var(--Sahulat-Blue);
+    color:white;
+}
+.verified{
+    width:30%;
+    height:40px;
+    background-color: var(--Sahulat-green);
+    top:10px;
+    right:10px;
+    color:white;
+}
+.verified i{
+    padding-right:
+}
+.area{
+    background-color:var(--Sahulat-Blue);
+    color:white;
+}
+.secondary-info{
+    color:var(--Sahulat-Blue);
+    font-weight:700px;
+}
+.review{
+    color:rgb(232, 195, 47);
+}
+
+
+/* profile-card */
+.Pname{
+    background-color: var(--Fresh-Green);
+    width:20%;
+    height:100px;
+    text-align: center;
+    font-size:40px
+}
+.new-p{
+    background-color: transparent;
+    color:black;
+}
+.c-services i{
+    font-size:40px;
+}
+.textarea{
+    width:100%;
+    height:150px;
+}
+.hero{
+    background: #2A7B9B;
+background: linear-gradient(90deg,rgba(42, 123, 155, 1) 8%, rgba(87, 199, 133, 1) 80%);
+    height:400px;
+}
+.logo-name{
+    color:var(--Sahulat-green)
+}
+.container-fluid{}

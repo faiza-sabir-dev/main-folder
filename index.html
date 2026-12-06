@@ -16,6 +16,516 @@
 </head>
 <body>
     
+<!-- header-section -->
+ 
+<nav class="navbar navbar-expand-lg bg-body-tertiary px-5">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="images/Screenshot 2026-12-06 111528.png" alt="sahulat" width="30" height="24">Sahu<span class="logo-name">lat</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 pe-2 mb-lg-0">
+        <li class="nav-item ">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#services" id="">Services</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#provider-listing" id="">Provider Listing</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="#provider-profile" id="">Provider Profile</a>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link" href="#booking-form" id="">Booking Form</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" href="#my-bookings" id="">My bookings</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <button class="btn px-5" type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<!-- hero-section -->
+
+<div class="container-fluid  ">
+  <div class="row hero justify-content-center align-items-center">
+    <div class="col-sm-12 text-center">
+      <h1 class="text-white">Sahulat</h1>
+      <p>Your One-stop Solution for Everyday Services</p>
+            <p>Easy, Fast, Reliable</p>
+
+      
+  
+  <div class="m-auto w-50"><div class="input-group mb-3"><input type="text" class="form-control" placeholder="Search" aria-label="Recipient’s username" aria-describedby="button-addon2"><button class="btn btn-danger text-center w-25 outline-0 border-0" type="button" id="button-addon2">Search</button></div></div>
+</div>
+    </div>
+    
+  </div>
+  
+</div>
+
+
+<!-- cards -->
+     <h2 class="mt-3 mb-4 text-center">Service Category</h2>
+
+ <div class="container-fluid " id="services">
+ <div class="row px-auto">
+  <div class="col-sm-3 mb-3 mb-sm-0">
+    <div class="card text-center">
+      <div class="card-body c-services">
+<!-- <i class="fa-solid fa-house mb-2"></i>      -->
+   <h5 class="card-title">Home Services</h5>
+        <p class="card-text">Repairs, Miantenance & More</p>
+        <a href="#" class="btn">Explore Services</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-3">
+    <div class="card text-center">
+      <div class="card-body c-services">
+        <!-- <i class="fa-brands fa-accessible-icon mb-2"></i> -->
+        <h5 class="card-title">Health</h5>
+        <p class="card-text">Medical & Wellness Service</p>
+        <a href="#" class="btn ">Explore Services</a>
+      </div>
+    </div>
+  </div>
+    <div class="col-sm-3">
+    <div class="card text-center">
+      <div class="card-body c-services">
+        <h5 class="card-title">Bills & Top-ups</h5>
+        <p class="card-text">Pay Bills, Recharge &More</p>
+        <a href="#" class="btn ">Explore Services</a>
+      </div>
+    </div>
+  </div>
+    <div class="col-sm-3">
+    <div class="card text-center">
+      <div class="card-body c-services">
+        <h5 class="card-title">Education</h5>
+        <p class="card-text">learning & Courses</p>
+        <a href="#" class="btn  ">Explore Services</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- provider-listing -->
+ <h2 class="text-center mt-4" id="provider-listing">Provider Listing</h2>
+ <div class="row mt-3 mb-3 p-3">
+  <div class="col-md-6">
+    <label for="inputState" class="form-label">Category</label>
+    <select id="inputState" class="form-select" placeholder="category">
+      <option >Deep Cleaning</option>
+            <option>Bills & Top-ups</option>
+      <option>Education</option>
+      <option>Home Services</option>
+       <option>Health</option>
+
+    </select>
+
+  </div>
+  <div class="col-md-6">
+    <label for="inputState" class="form-label">Areas</label>
+    <select id="inputState" class="form-select" placeholder="category">
+      <option >PECHS;Clifton;DHA;North Nazimabad</option>
+            <option>DHA;Gulshan-e-Iqbal;Nazimabad;North Nazimabad;Saddar</option>
+      <option selected>Gulshan-e-Iqbal;DHA</option>
+      <option>North Nazimabad;Lyari;PECHS;Clifton;Korangi</option>
+            <option>PECHS;North Nazimabad</option>
+
+                  <option>FB Area;DHA;PECHS;North Nazimabad</option>
+
+
+    </select>
+
+  </div>
+  </div>
+<div class="container-fluid">
+ <div class="row row-gap-2  ">
+<!-- provider 1 -->
+  <div class="col-sm-6">
+    <div class="card position-relative">
+       <div class="verified position-absolute rounded-pill text-center py-1">
+   <i class="fa-solid fa-star pe-4"></i>   <span class="fs-5">Verified</span>
+ </div>
+      <div class="card-body d-flex flex-column ">
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed</h5>
+        <p class="card-text mb-1">Service Name</p>
+                <p class="card-text secondary-info fs-4">Deep Cleansing</p>
+                <p class="mb-1">Area</p>
+                <span class=" area rounded-1 p-3 border-0">PECHS, Clifton, DHA, North Nazimabad</span>
+<div class="row mt-3">
+    <div class="col-4">
+        <i class="fa-solid fa-star review"></i>
+         <i class="fa-solid fa-star review"></i>
+          <i class="fa-solid fa-star review"></i>
+           <i class="fa-solid fa-star review"></i> 4.56
+    </div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- provider 2 -->
+<div class="col-sm-6">
+    <div class="card position-relative">
+       <div class="verified position-absolute rounded-pill text-center py-1">
+   <i class="fa-solid fa-star pe-4"></i>   <span class="fs-5">Verified</span>
+ </div>
+      <div class="card-body d-flex flex-column ">
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed</h5>
+        <p class="card-text mb-1">Service Name</p>
+                <p class="card-text secondary-info fs-4">Deep Cleansing</p>
+                <p class="mb-1">Area</p>
+                <span class=" area rounded-1 p-3 border-0">PECHS, Clifton, DHA, North Nazimabad</span>
+<div class="row mt-3">
+    <div class="col-4">
+        <i class="fa-solid fa-star review"></i>
+         <i class="fa-solid fa-star review"></i>
+          <i class="fa-solid fa-star review"></i>
+           <i class="fa-solid fa-star review"></i> 4.56
+    </div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+   <!-- provider 3 -->
+    <div class="col-sm-6">
+    <div class="card position-relative">
+       <div class="verified position-absolute rounded-pill text-center py-1">
+   <i class="fa-solid fa-star pe-4"></i>   <span class="fs-5">Verified</span>
+ </div>
+      <div class="card-body d-flex flex-column ">
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed</h5>
+        <p class="card-text mb-1">Service Name</p>
+                <p class="card-text secondary-info fs-4">Deep Cleansing</p>
+                <p class="mb-1">Area</p>
+                <span class=" area rounded-1 p-3 border-0">PECHS, Clifton, DHA, North Nazimabad</span>
+<div class="row mt-3">
+    <div class="col-4">
+        <i class="fa-solid fa-star review"></i>
+         <i class="fa-solid fa-star review"></i>
+          <i class="fa-solid fa-star review"></i>
+           <i class="fa-solid fa-star review"></i> 4.56
+    </div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+    <!-- provider 4 -->
+     <div class="col-sm-6">
+    <div class="card position-relative">
+       <div class="verified position-absolute rounded-pill text-center py-1">
+   <i class="fa-solid fa-star pe-4"></i>   <span class="fs-5">Verified</span>
+ </div>
+      <div class="card-body d-flex flex-column ">
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed</h5>
+        <p class="card-text mb-1">Service Name</p>
+                <p class="card-text secondary-info fs-4">Deep Cleansing</p>
+                <p class="mb-1">Area</p>
+                <span class=" area rounded-1 p-3 border-0">PECHS, Clifton, DHA, North Nazimabad</span>
+<div class="row mt-3">
+    <div class="col-4">
+        <i class="fa-solid fa-star review"></i>
+         <i class="fa-solid fa-star review"></i>
+          <i class="fa-solid fa-star review"></i>
+           <i class="fa-solid fa-star review"></i> 4.56
+    </div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+     <!-- provider 5 -->
+      <div class="col-sm-6">
+    <div class="card position-relative">
+       <div class="verified position-absolute rounded-pill text-center py-1">
+   <i class="fa-solid fa-star pe-4"></i>   <span class="fs-5">Verified</span>
+ </div>
+      <div class="card-body d-flex flex-column ">
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed</h5>
+        <p class="card-text mb-1">Service Name</p>
+                <p class="card-text secondary-info fs-4">Deep Cleansing</p>
+                <p class="mb-1">Area</p>
+                <span class=" area rounded-1 p-3 border-0">PECHS, Clifton, DHA, North Nazimabad</span>
+<div class="row mt-3">
+    <div class="col-4">
+        <i class="fa-solid fa-star review"></i>
+         <i class="fa-solid fa-star review"></i>
+          <i class="fa-solid fa-star review"></i>
+           <i class="fa-solid fa-star review"></i> 4.56
+    </div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+      <!-- provider 6 -->
+       <div class="col-sm-6">
+    <div class="card position-relative">
+       <div class="verified position-absolute rounded-pill text-center py-1">
+   <i class="fa-solid fa-star pe-4"></i>   <span class="fs-5">Verified</span>
+ </div>
+      <div class="card-body d-flex flex-column ">
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed</h5>
+        <p class="card-text mb-1">Service Name</p>
+                <p class="card-text secondary-info fs-4">Deep Cleansing</p>
+                <p class="mb-1">Area</p>
+                <span class=" area rounded-1 p-3 border-0">PECHS, Clifton, DHA, North Nazimabad</span>
+<div class="row mt-3">
+    <div class="col-4">
+        <i class="fa-solid fa-star review"></i>
+         <i class="fa-solid fa-star review"></i>
+          <i class="fa-solid fa-star review"></i>
+           <i class="fa-solid fa-star review"></i> 4.56
+    </div>
+    
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+    
+</div>
+
+
+
+
+ <!-- provider-listing-end -->
+
+
+<!-- provider-profile -->
+ <h2 class="text-center mt-3 mb-3">Provider Profile</h2>
+ <div class="container-fluid" id="provider-profile">
+ <div class="row row-gap-2  ">
+<!-- provider 1 -->
+  <div class="col-sm-6">
+    <div class="card position-relative">
+      
+      <div class="card-body d-flex flex-column ">
+<div class="d-flex gap-4 align-items-center">
+      <div class="Pname badge rounded-circle align-content-center ">MJ</div>
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed <br>
+     <span class="fs-5">Deep cleaning . 2 years Experience</span>   </h5> 
+        
+        </div>
+                
+
+
+                       <span class=" new-p  mt-1  p-2 ">Price -Range:  PKR 3000 - 9000</span>
+
+                <span class="new-p  p-2 "> Areas served: PECHS, Clifton, DHA, North Nazimabad</span>
+<button type="button" class="btn btn-success mt-1">Book Now</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6">
+    <div class="card position-relative">
+      
+      <div class="card-body d-flex flex-column ">
+<div class="d-flex gap-4 align-items-center">
+      <div class="Pname badge rounded-circle align-content-center ">MJ</div>
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed <br>
+     <span class="fs-5">Deep cleaning . 2 years Experience</span>   </h5> 
+        
+        </div>
+                
+
+
+                       <span class=" new-p  mt-1  p-2 ">Price -Range:  PKR 3000 - 9000</span>
+
+                <span class="new-p  p-2 "> Areas served: PECHS, Clifton, DHA, North Nazimabad</span>
+<button type="button" class="btn btn-success mt-1">Book Now</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6">
+    <div class="card position-relative">
+      
+      <div class="card-body d-flex flex-column ">
+<div class="d-flex gap-4 align-items-center">
+      <div class="Pname badge rounded-circle align-content-center ">MJ</div>
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed <br>
+     <span class="fs-5">Deep cleaning . 2 years Experience</span>   </h5> 
+        
+        </div>
+                
+
+
+                       <span class=" new-p  mt-1  p-2 ">Price -Range:  PKR 3000 - 9000</span>
+
+                <span class="new-p  p-2 "> Areas served: PECHS, Clifton, DHA, North Nazimabad</span>
+<button type="button" class="btn btn-success mt-1">Book Now</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6">
+    <div class="card position-relative">
+      
+      <div class="card-body d-flex flex-column ">
+<div class="d-flex gap-4 align-items-center">
+      <div class="Pname badge rounded-circle align-content-center ">MJ</div>
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed <br>
+     <span class="fs-5">Deep cleaning . 2 years Experience</span>   </h5> 
+        
+        </div>
+                
+
+
+                       <span class=" new-p  mt-1  p-2 ">Price -Range:  PKR 3000 - 9000</span>
+
+                <span class="new-p  p-2 "> Areas served: PECHS, Clifton, DHA, North Nazimabad</span>
+<button type="button" class="btn btn-success mt-1">Book Now</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6">
+    <div class="card position-relative">
+      
+      <div class="card-body d-flex flex-column ">
+<div class="d-flex gap-4 align-items-center">
+      <div class="Pname badge rounded-circle align-content-center ">MJ</div>
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed <br>
+     <span class="fs-5">Deep cleaning . 2 years Experience</span>   </h5> 
+        
+        </div>
+                
+
+
+                       <span class=" new-p  mt-1  p-2 ">Price -Range:  PKR 3000 - 9000</span>
+
+                <span class="new-p  p-2 "> Areas served: PECHS, Clifton, DHA, North Nazimabad</span>
+<button type="button" class="btn btn-success mt-1">Book Now</button>
+
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6">
+    <div class="card position-relative">
+      
+      <div class="card-body d-flex flex-column ">
+<div class="d-flex gap-4 align-items-center">
+      <div class="Pname badge rounded-circle align-content-center ">MJ</div>
+
+        <h5 class="card-title mb-3 fs-2">Mahnoor Javed <br>
+     <span class="fs-5">Deep cleaning . 2 years Experience</span>   </h5> 
+        
+        </div>
+                
+
+
+                       <span class=" new-p  mt-1  p-2 ">Price -Range:  PKR 3000 - 9000</span>
+
+                <span class="new-p  p-2 "> Areas served: PECHS, Clifton, DHA, North Nazimabad</span>
+<button type="button" class="btn btn-success mt-1">Book Now</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- provider-profile-end -->
+
+
+<!-- booking-form -->
+
+ <div class="container" id="booking-form">
+        <div class="row">
+          
+            <div class="col-12">
+                <form class="row g-3">
+                    <h2 class="text-center mt-5">Book a Service</h2>
+  <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Full Name</label>
+    <input type="text" class="form-control" id="inputEmail4 " required placeholder="Enter your full name">
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Password</label>
+    <input type="password" class="form-control" id="inputPassword4" required minlength="11" placeholder="********">
+  </div>
+  <div class="col-12">
+    <label for="inputAddress" class="form-label">Area/ Location</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+    <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Phone-No</label>
+    <input type="number" class="form-control" id="inputPassword4" required minlength="11" placeholder="Enter your phone number">
+  </div>
+  <div class="col-md-6">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>karachi</option>
+            <option>Lahore</option>
+      <option>Islambad</option>
+      <option>Rawalpindi</option>
+
+    </select>
+
+  </div>
+  
+  <!-- ............... -->
+   <div class="col-md-6">
+    <label for="inputEmail4" class="form-label">Preffered Date</label>
+    <input type="date" class="form-control" id="inputEmail4 " required>
+  </div>
+  <div class="col-md-6">
+    <label for="inputPassword4" class="form-label">Time-Slot</label>
+    <input type="time" class="form-control" id="inputPassword4" placeholder="Morning, Evening, Afternoon..">
+  </div>
+  <!-- ............. -->
+   <div class="col-sm-12 d-flex flex-column">
+        <label for="inputPassword4" class="form-label">Additional Notes</label>
+
+    <textarea name="" id="" class="textarea" ></textarea>
+  </div>
+  
+ 
+  <div class="col-12 w-100">
+    <button type="submit" class="btn btn-primary border-0 booking">Confirm Booking</button>
+  </div>
+</form>
+            </div>
+        </div>
+    </div>
+
+
+<!-- booking-form-end -->
 
 
     <script type="module" src="bootstrap-5.3.9-dist/js/bootstrap.js"></script>
